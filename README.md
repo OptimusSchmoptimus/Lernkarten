@@ -1,6 +1,9 @@
 # Allgemein
 Deck mit selbst erstellten Karten zu den einzelnen Modulen. Bei fehlern könnt ihr das bearbeiten.
 
+
+Das wir von Zeit zu Zeit geupdated....
+
 ## Anki
 Link für Anki Download: https://apps.ankiweb.net/
 
