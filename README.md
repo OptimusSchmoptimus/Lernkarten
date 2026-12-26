@@ -6,8 +6,11 @@ Das wird von Zeit zu Zeit geupdated....
 
 ## Fortschritt
 Digitaltechnik I: ----------
+
 Grundlagen der Programmierung: ----------
+
 Mathematik für Informatiker I: ###-------
+
 Modelierung: ----------
 
 Fortschrittsleiste ist keinem Maßstab entsprechend (random BS)
