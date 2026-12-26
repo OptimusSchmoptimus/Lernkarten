@@ -2,7 +2,15 @@
 Deck mit selbst erstellten Karten zu den einzelnen Modulen. Bei fehlern könnt ihr das bearbeiten.
 
 
-Das wir von Zeit zu Zeit geupdated....
+Das wird von Zeit zu Zeit geupdated....
+
+## Fortschritt
+Digitaltechnik I: ----------
+Grundlagen der Programmierung: ----------
+Mathematik für Informatiker I: ###-------
+Modelierung: ----------
+
+Fortschrittsleiste ist keinem Maßstab entsprechend (random BS)
 
 ## Anki
 Link für Anki Download: https://apps.ankiweb.net/
