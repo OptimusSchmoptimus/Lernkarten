@@ -5,13 +5,13 @@ Deck mit selbst erstellten Karten zu den einzelnen Modulen. Bei fehlern könnt i
 Das wird von Zeit zu Zeit geupdated....
 
 ## Fortschritt
-Digitaltechnik I: ----------
+Digitaltechnik I:              ----------
 
 Grundlagen der Programmierung: ----------
 
-Mathematik für Informatiker I: ###-------
+Mathematik für Informatiker I: ####------
 
-Modelierung: ----------
+Modelierung:                   ----------
 
 Fortschrittsleiste ist keinem Maßstab entsprechend (random BS)
 
